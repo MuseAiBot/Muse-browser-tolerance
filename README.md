@@ -1,5 +1,7 @@
 # Where Your Muse Can Go Without Issues
 
+![Muse-browser-tolerance](assets/hero.svg)
+
 100 platforms, ranked by how long they tolerate an AI agent operating through a VM browser: automated logins, bulk follows, bulk posts, and bot-like traffic.
 
 ## The short version
