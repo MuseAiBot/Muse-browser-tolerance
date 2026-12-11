@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Muse-browser-tolerance, please cite it as below."
+type: software
+title: Muse-browser-tolerance
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Where your Muse can go without issues: 100 platforms ranked by how long they tolerate an AI agent operating through a VM browser."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Muse-browser-tolerance"
+url: "https://museaibot.github.io/Muse-browser-tolerance/"
+license: MIT
+keywords:
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
+  - museaichat
+  - museaicodes
+  - museaimeta
+  - museaimodel
